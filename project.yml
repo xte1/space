@@ -1,0 +1,31 @@
+name: SpaceVR
+options:
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  SpaceVR:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+      - path: Environments
+        buildPhase: resources
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: SpaceVR
+        UILaunchScreen: {}
+        UIRequiresFullScreen: true
+        UIStatusBarHidden: true
+        UIViewControllerBasedStatusBarAppearance: true
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationLandscapeRight]
+        NSCameraUsageDescription: الكاميرا لعرض غرفتك وتتبع اليد
+        NSMicrophoneUsageDescription: الميكروفون للبحث الصوتي
+        NSSpeechRecognitionUsageDescription: لتحويل صوتك إلى نص
+        NSPhotoLibraryUsageDescription: لعرض صورك وفيديوهاتك في المعرض
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.spacevr
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: NO
